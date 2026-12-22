@@ -21,13 +21,13 @@ This repository (`distrimarket-common`) serves as the shared foundation of the e
 | Component | Repository | Port | Responsibility |
 | :--- | :--- | :---: | :--- |
 | **Shared Core & Contracts** | [`distrimarket-common`](https://github.com/facu18xk/distrimarket-common) | — | OpenAPI 3.0 DTOs, Liquibase migrations (`001–008`), shared Redis cache & JWT utilities |
-| **API Gateway** | `distrimarket-gateway` | `8080` | Spring Cloud Gateway, JWT validation, `lb://` routing, unified Swagger UI |
-| **Service Discovery** | `distrimarket-gateway/eureka-server` | `8761` | Netflix Eureka registry & health heartbeats |
-| **Inventory Service** | `distrimarket-ms-featureB` (`DISTRIMARKET-INVENTARIO`) | `8081` | Products, categories, brands, warehouses, stock levels, adjustments & transfers |
-| **Sales Service** | `distrimarket-ms-featureC` (`DISTRIMARKET-VENTAS`) | `8082` | Sales invoices, customers, promotions engine, payment methods & sales analytics |
-| **Purchases Service** | `distrimarket-ms-featureA` (`DISTRIMARKET-COMPRAS`) | `8083` | Suppliers, purchase orders, purchase invoices & purchasing analytics |
-| **Auth & Identity Service** | `distrimarket-ms-auth` (`DISTRIMARKET-AUTH`) | `8084` | JWT issuance, BCrypt authentication, multi-role RBAC, users & employees |
-| **Frontend SPA** | `distrimarket-ui` | `5173` | React 19 + TypeScript + Tailwind CSS v4 + Radix UI web application |
+| **API Gateway** | [`distrimarket-gateway`](https://github.com/BrMiete/distrimarket-gateway) | `8080` | Spring Cloud Gateway, JWT validation, `lb://` routing, unified Swagger UI |
+| **Service Discovery** | [`distrimarket-gateway/eureka-server`](https://github.com/BrMiete/distrimarket-gateway/tree/main/eureka-server) | `8761` | Netflix Eureka registry & health heartbeats |
+| **Inventory Service** | [`distrimarket-ms-featureB`](https://github.com/facu18xk/distrimarket-ms-featureB) (`DISTRIMARKET-INVENTARIO`) | `8081` | Products, categories, brands, warehouses, stock levels, adjustments & transfers |
+| **Sales Service** | [`distrimarket-ms-featureC`](https://github.com/facu18xk/distrimarket-ms-featureC) (`DISTRIMARKET-VENTAS`) | `8082` | Sales invoices, customers, promotions engine, payment methods & sales analytics |
+| **Purchases Service** | [`distrimarket-ms-featureA`](https://github.com/facu18xk/distrimarket-ms-featureA) (`DISTRIMARKET-COMPRAS`) | `8083` | Suppliers, purchase orders, purchase invoices & purchasing analytics |
+| **Auth & Identity Service** | [`distrimarket-ms-auth`](https://github.com/CamilaGrahl/distrimarket-ms-auth) (`DISTRIMARKET-AUTH`) | `8084` | JWT issuance, BCrypt authentication, multi-role RBAC, users & employees |
+| **Frontend SPA** | [`distrimarket-ui`](https://github.com/facu18xk/distrimarket-ui) | `5173` | React 19 + TypeScript + Tailwind CSS v4 + Radix UI web application |
 
 ---
 
